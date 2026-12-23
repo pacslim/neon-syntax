@@ -1,0 +1,88 @@
+{
+  "band": "NEON//SYNTAX",
+  "credit": "Milscap, WSFM",
+  "licence": "CC BY 4.0",
+  "source": "https://github.com/pacslim/neon-syntax",
+  "members": [
+    {
+      "id": "Aoi-01",
+      "stage_name": "MIRA-V",
+      "full_name": "Aoi Hoshino",
+      "age": 22,
+      "theme_color": "Cyan / Metallic Teal",
+      "genre": "Kawaii Future Bass / 16-Bit Glitch-Pop",
+      "solo_track": {
+        "title": "Kimi no Heartbeat",
+        "album": "Crystalline Days",
+        "bpm": "86 to 96 BPM",
+        "duration_secs": 180
+      }
+    },
+    {
+      "id": "Kuro-04",
+      "stage_name": "REINA",
+      "age": 25,
+      "theme_color": "Crimson / Dark Charcoal",
+      "genre": "Industrial Electro-Rock",
+      "solo_track": {
+        "title": "Shatter the Glass",
+        "album": "The Last Performance",
+        "bpm": 135,
+        "duration_secs": 180
+      }
+    },
+    {
+      "id": "Yoru-07",
+      "stage_name": "KAIRO",
+      "age": 23,
+      "theme_color": "Violet / Indigo",
+      "genre": "Trip-Hop J-Rap Fusion / Dancehall Beats",
+      "solo_track": {
+        "title": "Midnight Tokyo",
+        "album": "Concrete Melodies",
+        "bpm": 120,
+        "duration_secs": 180
+      }
+    }
+  ],
+  "related_artists": [
+    {
+      "id": "Zero-00",
+      "stage_name": "REN",
+      "age": 24,
+      "theme_color": "Obsidian / Cobalt Blue",
+      "genre": "Synth-Pop / Electronic R&B",
+      "solo_track": {
+        "title": "Velocity Drive",
+        "album": "Chrome Ambition",
+        "bpm": 120
+      }
+    }
+  ],
+  "group_maxi_single": {
+    "release_title": "Gravity on the Ground / Empire in the Rain",
+    "tracks": [
+      {
+        "side": "A-Side",
+        "title": "Gravity on the Ground",
+        "album": "The Center of the Storm",
+        "genre": "Hybrid Stadium Pop",
+        "bpm": 90,
+        "duration_secs": 180
+      },
+      {
+        "side": "B-Side",
+        "title": "Empire in the Rain",
+        "album": "The Collective Ascent",
+        "genre": "Hyper-Pop Fusion",
+        "bpm": 120,
+        "duration_secs": 180
+      }
+    ]
+  },
+  "music_video": {
+    "title": "Interlinked Codes (Rain in Tokyo)",
+    "bpm": 120,
+    "url": "https://youtu.be/gu8av_XDpy8"
+  }
+}

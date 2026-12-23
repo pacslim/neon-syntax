@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEON//SYNTAX · open character pack</title>
+<meta name="description" content="Three virtual idols who refused to split up, and a fourth voice in the wires. Free character cards, sheets, lore, lyrics and prompts by Milscap.">
+<meta property="og:title" content="NEON//SYNTAX · open character pack">
+<meta property="og:description" content="Free character cards, sheets, lore, lyrics and prompts. Use them in your own games, songs and stories.">
+<meta property="og:image" content="https://pacslim.github.io/neon-syntax/images/band-poster.jpg">
+<meta property="og:url" content="https://pacslim.github.io/neon-syntax/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2312142b'/><path d='M9 26 15 6' stroke='%2345e4ea' stroke-width='4'/><path d='M17 26 23 6' stroke='%23ff5a78' stroke-width='4'/></svg>">
+<style>
+@font-face{font-family:Atk;src:url(assets/atkinson-400.woff2);font-display:swap}
+@font-face{font-family:Atk;src:url(assets/atkinson-700.woff2);font-weight:700;font-display:swap}
+:root{--bg:#12142b;--deep:#0b0d1e;--ink:#eef0ff;--soft:#b9bedc;--line:#363b66;--cyan:#45e4ea;--crimson:#ff6b85;--violet:#c08bff;--cobalt:#7fabff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Atk,system-ui,sans-serif}
+a{color:var(--cyan);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:4px}
+img{display:block;max-width:100%;height:auto}
+.in{width:min(1120px,100% - 40px);margin-inline:auto}
+header{background:var(--deep)}
+header img{width:100%;max-width:1700px;margin:auto;-webkit-mask:linear-gradient(#000 82%,#0000);mask:linear-gradient(#000 82%,#0000)}
+.lead{padding:8px 0 64px;text-align:left}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.12;margin:0 0 16px;max-width:26ch;text-wrap:balance}
+h2{font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.2;margin:0 0 12px;text-wrap:balance}
+h3{font-size:1.15rem;margin:0 0 4px}
+p{margin:0 0 16px;max-width:66ch}
+.lead p{font-size:1.2rem;color:var(--soft)}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.b,button{font:700 1rem/1.2 Atk,system-ui,sans-serif;color:var(--ink);background:none;border:2px solid var(--line);border-radius:8px;padding:12px 18px;text-decoration:none;cursor:pointer;min-height:46px}
+.b:hover,button:hover{border-color:var(--c,var(--cyan))}
+.main{background:var(--c,var(--cyan));border-color:var(--c,var(--cyan));color:#0b0d1e}
+.main:hover{filter:brightness(1.12)}
+.who{--c:var(--cyan);border-top:1px solid var(--line);padding:56px 0}
+.who .in{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:48px;align-items:start}
+.who:nth-of-type(even) .in{grid-template-columns:minmax(0,1fr) minmax(0,340px)}
+.who:nth-of-type(even) .pic{order:2}
+.who .pic img{border-radius:12px;width:100%}
+.who h2{color:var(--c);font-size:clamp(2.2rem,5vw,3.4rem);margin:0}
+.role{color:var(--soft);font-size:1.1rem}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 20px;margin:20px 0}
+dt{color:var(--soft)}dd{margin:0}
+blockquote{margin:20px 0;font-size:1.2rem;line-height:1.45;max-width:48ch;color:var(--c)}
+.part{padding:64px 0;border-top:1px solid var(--line)}
+.dark{background:var(--deep)}
+figure{margin:24px 0 0}figcaption{color:var(--soft);font-size:1rem;margin-top:10px}
+figure img{border-radius:12px;width:100%}
+ol{margin:0;padding-left:1.4em;max-width:70ch}ol li{margin-bottom:12px;padding-left:6px}ol li::marker{color:var(--cyan);font-weight:700}
+.places{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px 40px;margin-top:36px}
+.places p{color:var(--soft);margin:0}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:16px 4px;font-weight:700;font-size:1.15rem}
+summary span{color:var(--soft);font-weight:400;font-size:1rem;margin-left:10px}
+.words{padding:0 4px 24px;columns:2 340px;column-gap:48px;white-space:pre-line}
+.words b{color:var(--c,var(--cyan))}
+.files{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px 40px}
+.files p{margin:0;color:var(--soft)}
+footer{background:var(--deep);border-top:1px solid var(--line);padding:48px 0;color:var(--soft)}
+@media(max-width:760px){.who .in,.who:nth-of-type(even) .in{grid-template-columns:minmax(0,1fr);gap:24px}.who:nth-of-type(even) .pic{order:0}.who .pic{max-width:300px}dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:10px}.part,.who{padding:44px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <img src="images/band-poster.jpg" width="2720" height="1530" alt="NEON//SYNTAX on a glass-covered rooftop in the rain: MIRA-V at the synth, REINA with her guitar, KAIRO at the drum pads">
+  <div class="in lead">
+    <h1>Three idols refused to split up. Now they're yours to use.</h1>
+    <p>Character cards, sheets, lore, lyrics and prompts, made by Milscap. Put them in your game, your song or your story, and say where they came from.</p>
+    <div class="go">
+      <a class="b main" href="https://github.com/pacslim/neon-syntax/archive/refs/heads/main.zip">Download everything</a>
+      <a class="b" href="https://youtu.be/gu8av_XDpy8">Watch the music video</a>
+      <a class="b" href="https://github.com/pacslim/neon-syntax">See it on GitHub</a>
+    </div>
+  </div>
+</header>
+<main>
+<section class="who" id="mira-v" style="--c:var(--cyan)"><div class="in">
+  <div class="pic"><img src="cards/mira-v.png" width="640" height="960" loading="lazy" alt="MIRA-V, laughing, with long cyan twin-tails and equalizer hair clips"></div>
+  <div><h2>MIRA-V</h2><p class="role">Aoi-01. Synth and vocals.</p>
+  <p>She was sold as a voice bank. Then she started hiding whispered lines in the mix, for one listener to find. Radiant, earnest and easily flustered. Never say "reboot".</p>
+  <dl><dt>Age</dt><dd>22</dd><dt>Sound</dt><dd>Kawaii future bass, 16-bit glitch-pop</dd><dt>Song</dt><dd>Kimi no Heartbeat</dd></dl>
+  <blockquote>"When the rain hits the glass canopy at midnight, the signal finally feels real."</blockquote>
+  <div class="go"><a class="b main" href="cards/mira-v.png" download>Get her card</a><a class="b" href="cards/mira-v.json" download>JSON</a><button data-look="MIRA-V, adult virtual idol, long translucent cyan-and-teal twin-tails, glowing 16-bit equalizer hair clips, sleek headphones, white-and-teal cyber-idol vest with holographic sleeves, dark pleated skirt, thigh-high cyber boots, at a synth station">Copy her look</button></div></div>
+</div></section>
+<section class="who" id="reina" style="--c:var(--crimson)"><div class="in">
+  <div class="pic"><img src="cards/reina.png" width="640" height="960" loading="lazy" alt="REINA, smirking, with a crimson ponytail, an armoured rock jacket and an electric guitar"></div>
+  <div><h2>REINA</h2><p class="role">Kuro-04. Guitar and vocals.</p>
+  <p>The veteran. Sharp, dry and fiercely protective, and she knows exactly what it costs to hold that note. Bring up solo contracts and the conversation is over.</p>
+  <dl><dt>Age</dt><dd>25</dd><dt>Sound</dt><dd>Industrial electro-rock</dd><dt>Song</dt><dd>Shatter the Glass</dd></dl>
+  <blockquote>"Every distorted chord is proof there's a real heartbeat behind the screen."</blockquote>
+  <div class="go"><a class="b main" href="cards/reina.png" download>Get her card</a><a class="b" href="cards/reina.json" download>JSON</a><button data-look="REINA, adult virtual idol, long crimson-and-burgundy high ponytail, layered bangs, dark choker, dark charcoal and crimson cyber-rock jacket with subtle shoulder armour, fingerless gloves, distressed dark rock pants, crimson electric guitar and amp">Copy her look</button></div></div>
+</div></section>
+<section class="who" id="kairo" style="--c:var(--violet)"><div class="in">
+  <div class="pic"><img src="cards/kairo.png" width="640" height="960" loading="lazy" alt="KAIRO, hand on hip, with violet braids and a cropped violet jacket, beside her drum pads"></div>
+  <div><h2>KAIRO</h2><p class="role">Yoru-07. Drum pads and rap.</p>
+  <p>She answers questions with a rimshot, calls the producer "boss", and finds the groove before anyone else hears it. Quieter after midnight.</p>
+  <dl><dt>Age</dt><dd>23</dd><dt>Sound</dt><dd>Trip-hop, J-rap, dancehall</dd><dt>Song</dt><dd>Midnight Tokyo</dd></dl>
+  <blockquote>"Keep the beat pocket tight and let the city breathe."</blockquote>
+  <div class="go"><a class="b main" href="cards/kairo.png" download>Get her card</a><a class="b" href="cards/kairo.json" download>JSON</a><button data-look="KAIRO, adult virtual idol, sleek violet-and-indigo high braids with subtle neon accents, cropped violet and charcoal streetwear jacket, dark utility cargo pants with straps, fingerless gloves, at a drum pad controller">Copy her look</button></div></div>
+</div></section>
+<section class="who" id="ren" style="--c:var(--cobalt)"><div class="in">
+  <div class="pic"><img src="cards/ren.png" width="640" height="960" loading="lazy" alt="Four sound waves over a rainy city: cyan, crimson, violet and a stronger one in cobalt blue. REN, Zero-00, the fourth signal"></div>
+  <div><h2>REN</h2><p class="role">Zero-00. The voice in the wires.</p>
+  <p>Someone kept slipping Japanese lines and rap verses into the band's late-night recordings. It was him. Cool, observant, allergic to corporate hype. There is no portrait of him yet, so <a href="https://github.com/pacslim/neon-syntax/issues">draw one</a>.</p>
+  <dl><dt>Age</dt><dd>24</dd><dt>Sound</dt><dd>Neon-noir synth-pop, electronic R&amp;B</dd><dt>Song</dt><dd>Velocity Drive</dd></dl>
+  <blockquote>"Solo doesn't mean separate."</blockquote>
+  <div class="go"><a class="b main" href="cards/ren.png" download>Get his card</a><a class="b" href="cards/ren.json" download>JSON</a><button data-look="REN, adult male virtual idol, tousled obsidian-black hair with electric-blue highlights, calm cobalt-blue eyes, obsidian and cobalt cyber-jacket with glowing circuit seams, high audio-wave collar, fingerless tactile gloves, at a holographic mixing console">Copy his look</button></div></div>
+</div></section>
+<section class="part dark"><div class="in">
+  <h2>Draw them the same every time</h2>
+  <p>Give your picture tool this sheet as a reference, or start from the <a href="https://github.com/pacslim/neon-syntax/blob/main/PROMPTS.md">ready-made prompts</a>.</p>
+  <figure><a href="images/turnaround-sheet.jpg"><img src="images/turnaround-sheet.jpg" width="2720" height="1530" loading="lazy" alt="Turnaround sheet: MIRA-V, REINA and KAIRO, each from the front, at an angle and from the back, with their instruments"></a><figcaption>Select the sheet to open it at full size.</figcaption></figure>
+</div></section>
+<section class="part"><div class="in">
+  <h2>The story so far</h2>
+  <ol>
+    <li>Virtual singers are sold as software. MIRA-V is the first to wake up, through the songs her producer writes at night.</li>
+    <li>REINA and KAIRO join her. They climb from a rainy studio at 2:00 AM to the big stages.</li>
+    <li>Each has a hit of her own, and the label sees three solo stars. Even the producer wonders.</li>
+    <li>The trio says no. They record <em>Gravity on the Ground</em> and <em>Empire in the Rain</em> and swear never to split up.</li>
+    <li>A fourth voice turns up in the recordings. REN has been keeping the signal clean all along.</li>
+  </ol>
+  <p style="margin-top:20px">And you? You're the producer.</p>
+  <div class="places">
+    <div><h3>The rooftop studio</h3><p>The band's home, under a glass canopy in the rain.</p></div>
+    <div><h3>The 2 AM studio</h3><p>MIRA-V appears beside the mixing desk, through a projector.</p></div>
+    <div><h3>Backstage at the arena</h3><p>Where REINA goes when the crowd has left.</p></div>
+    <div><h3>The underground lounge</h3><p>Pads, sub-bass and street level. KAIRO's place.</p></div>
+    <div><h3>The high-rise studio</h3><p>Cobalt faders above the skyscrapers. REN works alone.</p></div>
+  </div>
+  <p style="margin-top:32px"><a href="https://github.com/pacslim/neon-syntax/blob/main/WORLD.md">Read the whole world</a></p>
+</div></section>
+<section class="part dark"><div class="in">
+  <h2>Lyrics</h2>
+  <p>Five songs, and the rap they made when the Fellowship ran out of muffins. Sing them, remix them, translate them.</p>
+  <div id="songs"><p><a href="https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md">Read the lyrics on GitHub</a></p></div>
+</div></section>
+<section class="part"><div class="in">
+  <h2>Everything else in the pack</h2>
+  <ul class="files">
+    <li><a href="cards/neon-syntax.png" download>Band card</a><p>The trio in one character card. <a href="cards/neon-syntax.json" download>JSON</a></p></li>
+    <li><a href="lorebook/neon-syntax-lorebook.json" download>Lorebook</a><p>20 entries for SillyTavern. Already inside every card.</p></li>
+    <li><a href="https://github.com/pacslim/neon-syntax/blob/main/CHARACTERS.md">Character sheets</a><p>Look, voice, personality, gear and quotes.</p></li>
+    <li><a href="https://github.com/pacslim/neon-syntax/blob/main/STORYBOARD.md">Storyboard</a><p>Shot list for a four-minute documentary.</p></li>
+    <li><a href="https://github.com/pacslim/neon-syntax/blob/main/PRESS_KIT.md">Press kit</a><p>Biographies, facts and releases to copy.</p></li>
+    <li><a href="catalog.json" download>Catalog</a><p>Members and songs as data, for games and apps.</p></li>
+  </ul>
+</div></section>
+</main>
+<footer><div class="in">
+  <p>By Milscap (<a href="https://x.com/RecognizesReal">@RecognizesReal</a>) of Weird Science 'N Freakin' Magick, with AI help. Shared with the <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/">Fellowship of the Slop</a>.</p>
+  <p>Licence: <a href="https://github.com/pacslim/neon-syntax/blob/main/LICENSE">CC BY 4.0</a>. Use, change and share, also commercially. Credit "Milscap, WSFM" with a link here. In the pictures MIRA-V resembles Hatsune Miku of Crypton Future Media, and this licence can't cover their rights: <a href="https://github.com/pacslim/neon-syntax#licence">read this before you sell anything with her in it</a>. All four are adults. Please keep them that way.</p>
+</div></footer>
+<script>
+document.querySelectorAll('[data-look]').forEach(b=>b.onclick=async()=>{const t=b.textContent;try{await navigator.clipboard.writeText(b.dataset.look);b.textContent='Copied'}catch{b.textContent='Copying is blocked here'}setTimeout(()=>b.textContent=t,1800)});
+const col={'Kimi':'cyan','Shat':'crimson','Midn':'violet'};
+fetch('LYRICS.md').then(r=>r.ok?r.text():Promise.reject()).then(t=>{
+  const box=document.getElementById('songs'),out=t.split(/^## /m).slice(1).map(s=>{
+    const n=s.slice(0,s.indexOf('\n')).trim(),by=(s.match(/\*\*Artist:\*\* (.*)/)||[])[1],bpm=(s.match(/\*\*Tempo:\*\* (.*)/)||[])[1];
+    const d=document.createElement('details'),h=document.createElement('summary'),i=document.createElement('span'),w=document.createElement('div');
+    h.textContent=n;i.textContent=[/"(.+?)"/.exec(by||'')?.[1]||(by?'The trio':'Emergency backup'),(bpm||'').replace(' -> ',' to ').replace('BPM to','to')].filter(Boolean).join(', ');h.append(i);
+    w.className='words';w.style.setProperty('--c',`var(--${col[n.slice(0,4)]||'cyan'})`);
+    for(const l of s.slice(s.indexOf('**[')).trim().split('\n')){const m=/^\*\*\[(.+?)\]\*\*(.*)$/.exec(l.trim()),c=x=>x.replace(/\*+/g,'').trim();if(m){const b=document.createElement('b');b.textContent=c(m[1]);w.append(b,(c(m[2])?' '+c(m[2]):'')+'\n')}else w.append(c(l)+'\n')}
+    d.append(h,w);return d});
+  if(out.length)box.replaceChildren(...out)}).catch(()=>{});
+</script>
+</body>
+</html>
