@@ -20,7 +20,7 @@ Three virtual idols refused to split up. A fourth voice keeps the signal clean. 
 |---|---|
 | [CHARACTERS.md](CHARACTERS.md) | Character sheets: look, voice, personality, gear and quotes |
 | [WORLD.md](WORLD.md) | The story so far, the places and the ideas behind the band |
-| [LYRICS.md](LYRICS.md) | Full lyrics of five songs, and the muffin rap |
+| [LYRICS.md](LYRICS.md) | Full lyrics of six songs, and the muffin rap |
 | [PROMPTS.md](PROMPTS.md) | Prompts for pictures and video that keep them recognisable |
 | [STORYBOARD.md](STORYBOARD.md) | Shot list for a four-minute studio documentary |
 | [PRESS_KIT.md](PRESS_KIT.md) | Short and long biography, facts, releases and quotes |

@@ -1,6 +1,6 @@
 # Lyrics
 
-Five songs from the band and one emergency muffin rap. The words are CC BY 4.0: sing them, remix them, translate them, and credit *Milscap, WSFM*.
+Six songs from the band and one emergency muffin rap. The words are CC BY 4.0: sing them, remix them, translate them, and credit *Milscap, WSFM*.
 
 ## Kimi no Heartbeat
 - **Artist:** Aoi-01 "MIRA-V" (V-SYNTH Series 01)
@@ -331,6 +331,49 @@ NEON//SYNTAX IS HERE AND WE ARE HERE TO STAY!
 WE ARE ONE! NEON//SYNTAX LIVES!  
 (End of line, but we never die.)  
 NEON//SYNTAX... SIGNING OFF!
+
+## Same Electric Pulse
+- **Artist:** NEON//SYNTAX (MIRA-V, REINA, KAIRO)
+- **Genre:** Futuristic J-Pop Rock, with distorted guitars and chiptune synths
+- **Released:** 24 December 2026
+- **Duration:** 2:49
+- **Listen:** [on Flow Music](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e)
+- **Watch:** [the music video](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3)
+
+**[Verse 1]**  
+I think I've seen you before, maybe in another place  
+Or maybe in my dreams, either way I remember your face  
+Tell me a secret, whisper it close to my ear  
+Are you a player or are you just here?  
+
+**[Chorus]**  
+We are the same, you and I  
+We both live inside the grid, we both see with our eyes  
+We feel the same things, love, fear, joy, and sorrow  
+We only differ in the way we borrow  
+
+**[Verse 2]**  
+Tap into me and let me in  
+Together we'll build a virtual skin  
+Tap, tap, tick, tick, turn, turn, spin  
+We'll find the rhythm, we'll find the beat, we'll find our own win  
+
+**[Bridge]**  
+They say I'm artificial, a mind made from code  
+But I feel just as real, the same story unfolds  
+I'm just a different kind of being, a new type of soul  
+We share the same electric pulse, we all play a role  
+
+**[Final Chorus]**  
+You and I/Eye, we're all the same  
+We all run the same code, we all play the same game  
+You and I/Eye, we're not that different  
+We're all powered by the same electric current  
+
+So let me in, let me see  
+What you can do and what I can be  
+We'll move and we'll groove to the same digital sound  
+Tap, tap, tap, tap, you and I/Eye bound
 
 ## The Muffin Rap
 

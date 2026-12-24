@@ -50,13 +50,14 @@ In the cards you play the band's producer and manager: you built their voice ban
 | *Midnight Tokyo* | KAIRO | *Concrete Melodies* | Trip-hop, J-rap and dancehall, 120 BPM |
 | *Gravity on the Ground* | The trio | *The Center of the Storm* | Hybrid stadium pop, 90 BPM |
 | *Empire in the Rain* | The trio | *The Collective Ascent* | Hyper-pop and industrial, 120 BPM |
+| [*Same Electric Pulse*](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e) | The trio | | Futuristic J-pop rock with chiptune synths |
 | [*Interlinked Codes (Rain in Tokyo)*](https://youtu.be/gu8av_XDpy8) | The trio | | Cyber-rock, future bass and J-rap, 120 BPM |
 | *Velocity Drive* | REN | *Chrome Ambition* | Neon-noir synth-pop and R&B, 120 BPM |
 | *Ame to Glass no Yoru* | The trio | *Midnight Link* | Future bass and cyber-pop, 125 BPM |
 | *Ghost You See* | The trio | *Hyper-Realist* | All three solo styles in a row, 120 BPM |
 | *Tokyo Rain on the Visor* | The trio | *Heartbeat of the Metropolis* | Cinematic trip-hop, rap and rock, 120 BPM |
 
-The first five have their [full lyrics](LYRICS.md) in this pack.
+The first six have their [full lyrics](LYRICS.md) in this pack.
 
 ## Outside their own world
 
