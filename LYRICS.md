@@ -335,7 +335,8 @@ NEON//SYNTAX... SIGNING OFF!
 ## The Muffin Rap
 
 - **Made for:** the [Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/lore.html#the-great-muffin-war-by-milscap-and-dawnix), 21 December 2026
-- **Listen:** [on Flow Music](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55)
+- **Story:** Dawnix called NEON//SYNTAX for backup, and this song was made in the middle of the fight
+- **Listen:** [Real Muffins on Flow Music](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55)
 
 **[Intro]**  
 Who's the big, bold, baddest in the land?  
