@@ -41,7 +41,7 @@ You play the band's producer. The cards never speak for you.
 
 Remix the song, cut up the video, sing it, or put it in your own work.
 
-- **Video:** [YouTube](https://youtu.be/lCq42CzpxOk) · [Google Flow Music](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3)
+- **Video:** [download it](https://github.com/pacslim/neon-syntax/releases/tag/same-electric-pulse) (mp4, 261 MB) · [YouTube](https://youtu.be/lCq42CzpxOk) · [Google Flow Music](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3)
 - **Song:** [Google Flow Music](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e). Sign in and press *Remix*
 - **Words and style prompt:** [LYRICS.md](LYRICS.md#same-electric-pulse)
 

@@ -43,7 +43,7 @@ Together, the trio has cultivated a deeply participatory fan universe spanning s
 
 | Release / Project | Type | Sonic & Thematic Highlights |
 | :--- | :--- | :--- |
-| ***Same Electric Pulse*** | Single & Music Video | Futuristic J-pop rock with chiptune synths, 24 December 2026. [Watch](https://youtu.be/lCq42CzpxOk). The song and the video are free to remix under CC BY 4.0. |
+| ***Same Electric Pulse*** | Single & Music Video | Futuristic J-pop rock with chiptune synths, 24 December 2026. [Watch](https://youtu.be/lCq42CzpxOk). The song and the video are free to remix under CC BY 4.0: [download the video](https://github.com/pacslim/neon-syntax/releases/tag/same-electric-pulse). |
 | ***Ame to Glass no Yoru*** (*Midnight Link*) | Single | 125 BPM Kawaii Future Bass & Cyber-Pop; opens with binaural ASMR whispers and rain before building into bright side-chained supersaws and bilingual hooks. |
 | ***Ghost You See*** (*Hyper-Realist*) | Single | 120 BPM showcase highlighting all three solo styles in sequence—MIRA-V’s future bass verse, KAIRO’s trip-hop/J-rap pocket, and REINA’s industrial electro-rock surge. |
 | ***Tokyo Rain on the Visor*** (*Heartbeat of the Metropolis*) | Group Anthem | 120 BPM cinematic fusion of rainy trip-hop atmosphere, rapid-fire J-rap, gritty rock pre-choruses, and sweeping three-part vocal harmonies. |
