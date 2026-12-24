@@ -2,9 +2,9 @@
 
 # NEON//SYNTAX: open character pack
 
-Three virtual idols refused to split up. A fourth voice keeps the signal clean. Use them in your own games, stories, songs, pictures and videos.
+Three virtual idols refused to split up. A fourth voice keeps the signal clean. Use them in your own games, stories, songs, pictures and videos. Their newest song and video are free to remix too.
 
-**[Open the website](https://pacslim.github.io/neon-syntax/)** · [Download everything](https://github.com/pacslim/neon-syntax/archive/refs/heads/main.zip) · Watch: [Same Electric Pulse](https://youtu.be/lCq42CzpxOk) (new) and [Interlinked Codes](https://youtu.be/gu8av_XDpy8)
+**[Open the website](https://pacslim.github.io/neon-syntax/)** · [Download everything](https://github.com/pacslim/neon-syntax/archive/refs/heads/main.zip) · Watch: [Same Electric Pulse](https://youtu.be/lCq42CzpxOk) (new, [free to remix](#free-to-remix-same-electric-pulse)) and [Interlinked Codes](https://youtu.be/gu8av_XDpy8)
 
 | | Who | Sound | Colour | Card |
 |---|---|---|---|---|
@@ -37,13 +37,21 @@ Three virtual idols refused to split up. A fourth voice keeps the signal clean. 
 
 You play the band's producer. The cards never speak for you.
 
+## Free to remix: Same Electric Pulse
+
+Remix the song, cut up the video, sing it, or put it in your own work.
+
+- **Video:** [YouTube](https://youtu.be/lCq42CzpxOk) · [Google Flow Music](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3)
+- **Song:** [Google Flow Music](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e). Sign in and press *Remix*
+- **Words and style prompt:** [LYRICS.md](LYRICS.md#same-electric-pulse)
+
 ## Licence
 
-[CC BY 4.0](LICENSE): use, change and share it, also commercially. Credit *Milscap, WSFM* with a link to this page.
+[CC BY 4.0](LICENSE): use, change and share it, also commercially. Credit *Milscap, WSFM* with a link to this page. That goes for everything in this pack, and for the song and video of *Same Electric Pulse*.
 
-- **MIRA-V's look:** in the pictures she resembles Hatsune Miku, who belongs to Crypton Future Media. This licence can't cover their rights. For anything you sell, draw MIRA-V from [her text](CHARACTERS.md#mira-v): rain-jacket sleeves, cyber choker, no tie.
-- **The pictures** were made with AI. The licence covers what is ours in them.
-- **Not included:** Dawnix, the recordings of the songs, and the website's font, which has [its own licence](assets/FONT-LICENCE.txt).
+- **MIRA-V's look:** in the pictures and the video she resembles Hatsune Miku, who belongs to Crypton Future Media. This licence can't cover their rights. For anything you sell, draw MIRA-V from [her text](CHARACTERS.md#mira-v): rain-jacket sleeves, cyber choker, no tie.
+- **The pictures, the song and the video** were made with AI. The licence covers what is ours in them.
+- **Not included:** Dawnix, the recordings and videos of the other songs, and the website's font, which has [its own licence](assets/FONT-LICENCE.txt).
 
 All four are adults. Please keep them that way in your work.
 

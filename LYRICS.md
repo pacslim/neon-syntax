@@ -337,8 +337,10 @@ NEON//SYNTAX... SIGNING OFF!
 - **Genre:** Futuristic J-Pop Rock, with distorted guitars and chiptune synths
 - **Released:** 24 December 2026
 - **Duration:** 2:49
-- **Listen:** [on Flow Music](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e)
-- **Watch:** [the music video on YouTube](https://youtu.be/lCq42CzpxOk)
+- **Listen:** [on Google Flow Music](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e)
+- **Watch:** the music video [on YouTube](https://youtu.be/lCq42CzpxOk) or [on Google Flow Music](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3)
+- **Free to remix:** not only the words, but also the song and the video, under CC BY 4.0. Sign in on Google Flow Music, open the song and press *Remix*. Credit *Milscap, WSFM*
+- **Style prompt:** Futuristic J-pop rock with three female vocalists, distorted guitars, chiptune synths, punchy electronic drums, and a clean, uplifting, high-energy feel.
 
 **[Verse 1]**  
 I think I've seen you before, maybe in another place  
