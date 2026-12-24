@@ -4,7 +4,7 @@
 
 Three virtual idols refused to split up. A fourth voice keeps the signal clean. Use them in your own games, stories, songs, pictures and videos.
 
-**[Open the website](https://pacslim.github.io/neon-syntax/)** · [Download everything](https://github.com/pacslim/neon-syntax/archive/refs/heads/main.zip) · [Watch the music video](https://youtu.be/gu8av_XDpy8)
+**[Open the website](https://pacslim.github.io/neon-syntax/)** · [Download everything](https://github.com/pacslim/neon-syntax/archive/refs/heads/main.zip) · Watch: [Same Electric Pulse](https://youtu.be/lCq42CzpxOk) (new) and [Interlinked Codes](https://youtu.be/gu8av_XDpy8)
 
 | | Who | Sound | Colour | Card |
 |---|---|---|---|---|

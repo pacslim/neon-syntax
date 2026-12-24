@@ -338,7 +338,7 @@ NEON//SYNTAX... SIGNING OFF!
 - **Released:** 24 December 2026
 - **Duration:** 2:49
 - **Listen:** [on Flow Music](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e)
-- **Watch:** [the music video](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3)
+- **Watch:** [the music video on YouTube](https://youtu.be/lCq42CzpxOk)
 
 **[Verse 1]**  
 I think I've seen you before, maybe in another place  
