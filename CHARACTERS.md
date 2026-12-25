@@ -61,6 +61,7 @@ Keep the look, the colour and the instrument the same, and people will recognise
 | Outfit | Cropped violet and charcoal streetwear jacket, dark utility cargo pants with straps, glowing audio-wave choker, fingerless gloves |
 | Gear | Drum pad controller and a drumstick to spin |
 | Song | *Midnight Tokyo*, 120 BPM |
+| Coming soon | *Things I Love*, [promo](https://youtube.com/shorts/xi1Xg-7wfcc) |
 | Card | [PNG](cards/kairo.png) · [JSON](cards/kairo.json) |
 
 **Personality:** cool, streetwise and quick with words, and quieter late at night. She answers questions with a rimshot, calls the producer "boss" and finds the groove before anyone else hears it.

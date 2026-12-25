@@ -43,6 +43,7 @@ Together, the trio has cultivated a deeply participatory fan universe spanning s
 
 | Release / Project | Type | Sonic & Thematic Highlights |
 | :--- | :--- | :--- |
+| ***Things I Love*** | KAIRO solo | Coming soon. [Watch the promo](https://youtube.com/shorts/xi1Xg-7wfcc), 25 December 2026. |
 | ***Same Electric Pulse*** | Single & Music Video | Futuristic J-pop rock with chiptune synths, 24 December 2026. [Watch](https://youtu.be/lCq42CzpxOk). The song and the video are free to remix under CC BY 4.0: [download the video](https://github.com/pacslim/neon-syntax/releases/tag/same-electric-pulse). |
 | ***Ame to Glass no Yoru*** (*Midnight Link*) | Single | 125 BPM Kawaii Future Bass & Cyber-Pop; opens with binaural ASMR whispers and rain before building into bright side-chained supersaws and bilingual hooks. |
 | ***Ghost You See*** (*Hyper-Realist*) | Single | 120 BPM showcase highlighting all three solo styles in sequence—MIRA-V’s future bass verse, KAIRO’s trip-hop/J-rap pocket, and REINA’s industrial electro-rock surge. |

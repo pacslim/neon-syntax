@@ -4,7 +4,7 @@
 
 Three virtual idols refused to split up. A fourth voice keeps the signal clean. Use them in your own games, stories, songs, pictures and videos. Their newest song and video are free to remix too.
 
-**[Open the website](https://pacslim.github.io/neon-syntax/)** · [Download everything](https://github.com/pacslim/neon-syntax/archive/refs/heads/main.zip) · Watch: [Same Electric Pulse](https://youtu.be/lCq42CzpxOk) (new, [free to remix](#free-to-remix-same-electric-pulse)) and [Interlinked Codes](https://youtu.be/gu8av_XDpy8)
+**[Open the website](https://pacslim.github.io/neon-syntax/)** · [Download everything](https://github.com/pacslim/neon-syntax/archive/refs/heads/main.zip) · Coming soon: [KAIRO, Things I Love](https://youtube.com/shorts/xi1Xg-7wfcc) · Watch: [Same Electric Pulse](https://youtu.be/lCq42CzpxOk) (new, [free to remix](#free-to-remix-same-electric-pulse)) and [Interlinked Codes](https://youtu.be/gu8av_XDpy8)
 
 | | Who | Sound | Colour | Card |
 |---|---|---|---|---|
@@ -36,6 +36,14 @@ Three virtual idols refused to split up. A fourth voice keeps the signal clean. 
 **Other chat platforms:** open the JSON in the free [Platform Converter](https://pacslim.github.io/character-card-tools/platform_converter.html) and copy the fields.
 
 You play the band's producer. The cards never speak for you.
+
+## Coming soon: KAIRO, Things I Love
+
+KAIRO steps up to the microphone alone. [Watch the promo](https://youtube.com/shorts/xi1Xg-7wfcc).
+
+[![KAIRO leans on the window sill of a studio next to a tape deck, neon city in the rain outside. Text: Things I Love, coming soon](images/kairo-things-i-love-2.jpg)](https://youtube.com/shorts/xi1Xg-7wfcc)
+
+[![KAIRO with violet braids at the microphone, between tape machines and a rainy neon city. Text: KAIRO, Things I Love, coming soon](images/kairo-things-i-love.jpg)](https://youtube.com/shorts/xi1Xg-7wfcc)
 
 ## Free to remix: Same Electric Pulse
 

@@ -56,6 +56,7 @@ In the cards you play the band's producer and manager: you built their voice ban
 | *Ame to Glass no Yoru* | The trio | *Midnight Link* | Future bass and cyber-pop, 125 BPM |
 | *Ghost You See* | The trio | *Hyper-Realist* | All three solo styles in a row, 120 BPM |
 | *Tokyo Rain on the Visor* | The trio | *Heartbeat of the Metropolis* | Cinematic trip-hop, rap and rock, 120 BPM |
+| [*Things I Love*](https://youtube.com/shorts/xi1Xg-7wfcc) | KAIRO | | Coming soon |
 
 The first six have their [full lyrics](LYRICS.md) in this pack.
 
