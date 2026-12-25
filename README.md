@@ -39,7 +39,9 @@ You play the band's producer. The cards never speak for you.
 
 ## Coming soon: KAIRO, Things I Love
 
-KAIRO steps up to the microphone alone. [Watch the promo](https://youtube.com/shorts/xi1Xg-7wfcc).
+KAIRO steps up to the microphone alone. [Watch the promo](https://youtube.com/shorts/xi1Xg-7wfcc) or [the sneak peek](https://youtube.com/shorts/8OCOG2TZIR0).
+
+> "I got a third eye but I dont need to speculate!"
 
 [![KAIRO leans on the window sill of a studio next to a tape deck, neon city in the rain outside. Text: Things I Love, coming soon](images/kairo-things-i-love-2.jpg)](https://youtube.com/shorts/xi1Xg-7wfcc)
 
